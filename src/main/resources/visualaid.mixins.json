@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.leclowndu93150.visualaid.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "GameRendererAccessor",
+    "EntityGlowMixin",
+    "EntityGlowColorMixin",
+    "BrightnessMixin",
+    "EntityBrightnessMixin",
+    "CrosshairMixin",
+    "BlockOutlineMixin",
+    "GuiContrastMixin",
+    "FovMixin",
+    "ColorBlindMixin",
+    "HitboxMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

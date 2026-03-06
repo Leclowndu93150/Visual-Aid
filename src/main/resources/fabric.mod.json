@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "visualaid",
+  "version": "${version}",
+  "name": "VisualAid",
+  "description": "Modular visual accessibility toolkit for visually impaired players",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/visualaid/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "com.leclowndu93150.visualaid.client.VisualaidClient"
+    ],
+    "main": [
+      "com.leclowndu93150.visualaid.Visualaid"
+    ]
+  },
+  "mixins": [
+    "visualaid.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
