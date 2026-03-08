@@ -15,12 +15,21 @@ layout(std140) uniform ColorMatrix {
     vec3 Row2;
 };
 
+layout(std140) uniform ErrorShift {
+    vec3 ShiftRow0;
+    vec3 ShiftRow1;
+    vec3 ShiftRow2;
+};
+
 out vec4 fragColor;
 
 void main() {
     vec4 color = texture(InSampler, texCoord);
-    float r = dot(color.rgb, Row0);
-    float g = dot(color.rgb, Row1);
-    float b = dot(color.rgb, Row2);
-    fragColor = vec4(r, g, b, 1.0);
+    vec3 rgb = color.rgb;
+
+    vec3 simulated = vec3(dot(rgb, Row0), dot(rgb, Row1), dot(rgb, Row2));
+    vec3 error = rgb - simulated;
+    vec3 correction = vec3(dot(error, ShiftRow0), dot(error, ShiftRow1), dot(error, ShiftRow2));
+
+    fragColor = vec4(clamp(rgb + correction, 0.0, 1.0), color.a);
 }

@@ -16,7 +16,7 @@ public class ColorBlindModule implements AidModule {
     public String name() { return "Color Blind"; }
 
     @Override
-    public String description() { return "Color correction filters for protanopia, deuteranopia, tritanopia, and achromatopsia"; }
+    public String description() { return "Daltonization filters that shift colors to help distinguish them for protanopia, deuteranopia, tritanopia, and achromatopsia"; }
 
     @Override
     public boolean isEnabled() { return enabled; }

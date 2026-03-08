@@ -51,7 +51,7 @@ public class BlockOutlineMixin {
         double offY = pos.getY() - camPos.y();
         double offZ = pos.getZ() - camPos.z();
 
-        VertexConsumer fill = bufferSource.getBuffer(RenderTypes.debugQuads());
+        VertexConsumer fill = bufferSource.getBuffer(RenderTypes.debugFilledBox());
         PoseStack.Pose pose = poseStack.last();
         int fillColor = module.fillColor;
 

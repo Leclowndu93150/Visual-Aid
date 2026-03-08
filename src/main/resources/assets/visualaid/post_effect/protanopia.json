@@ -18,6 +18,11 @@
           { "name": "Row0", "type": "vec3", "value": [0.567, 0.433, 0.0] },
           { "name": "Row1", "type": "vec3", "value": [0.558, 0.442, 0.0] },
           { "name": "Row2", "type": "vec3", "value": [0.0, 0.242, 0.758] }
+        ],
+        "ErrorShift": [
+          { "name": "ShiftRow0", "type": "vec3", "value": [0.0, 0.0, 0.0] },
+          { "name": "ShiftRow1", "type": "vec3", "value": [0.7, 1.0, 0.0] },
+          { "name": "ShiftRow2", "type": "vec3", "value": [0.7, 0.0, 1.0] }
         ]
       }
     },

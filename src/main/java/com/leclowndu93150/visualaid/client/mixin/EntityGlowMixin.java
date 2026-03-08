@@ -33,7 +33,7 @@ public class EntityGlowMixin {
                 if (mc.player.distanceTo(entity) > module.glowRange) {
                     return;
                 }
-                if (!module.seeThroughWalls && !mc.player.hasLineOfSight(entity)) {
+                if (!module.seeThroughWalls && !mc.player.hasLineOfSight(entity, net.minecraft.world.level.ClipContext.Block.VISUAL, net.minecraft.world.level.ClipContext.Fluid.NONE, entity.getEyeY())) {
                     return;
                 }
             }
